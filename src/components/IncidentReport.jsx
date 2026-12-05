@@ -6,7 +6,7 @@ import {
   Loader2, CheckCircle2, AlertTriangle, RotateCcw,
 } from "lucide-react";
 
-const API_URL = "http://https://breakthehook.onrender.com";
+const API_URL = "https://breakthehook.onrender.com";
 
 export default function IncidentReport({ onBack }) {
   const initialForm = {
