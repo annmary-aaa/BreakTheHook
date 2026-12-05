@@ -1,0 +1,21 @@
+@"
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Build files
+dist/
+__pycache__/
+*.pyc
+
+# Editor files
+.vscode/
+"@ | Add-Content .gitignore
