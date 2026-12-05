@@ -217,7 +217,7 @@ python app.py
 The Flask backend should be available at:
 
 ```text
-http://127.0.0.1:5000
+http://https://breakthehook.onrender.com
 ```
 
 ### 6. Start the Frontend

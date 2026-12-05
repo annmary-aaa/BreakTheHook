@@ -16,7 +16,7 @@ import {
   LockKeyhole
 } from "lucide-react";
 
-const API_URL = "http://127.0.0.1:5000";
+const API_URL = "http://https://breakthehook.onrender.com";
 
 const suggestions = [
   {
